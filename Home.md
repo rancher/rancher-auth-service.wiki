@@ -33,11 +33,11 @@ Each auth provider should implement the https://github.com/rancher/rancher-auth-
 add the provider to the supported list of providers.
 
 Each auth provider implementation should:
-1) Define the list of setting names against which the provider config gets stored in cattle DB.
-2) Provide logic to list the settings, initialize the settings from the config object
-3) Encapsulate the provider specific internal implementation based on the specific protocol.
-4) Provide translation from provider specific accounts/org structures to rancher model
-5) Implement the provider specific token generation and lookup of identities.
+1. Define the list of setting names against which the provider config gets stored in cattle DB.
+2. Provide logic to list the settings, initialize the settings from the config object
+3. Encapsulate the provider specific internal implementation based on the specific protocol.
+4. Provide translation from provider specific accounts/org structures to rancher model
+5. Implement the provider specific token generation and lookup of identities.
 
 Checkout the existing implementations of github/shibboleth providers under:
 https://github.com/rancher/rancher-auth-service/tree/master/providers
