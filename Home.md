@@ -14,16 +14,17 @@ github and shibboleth(saml)
 Each access control provider has its own top-level API type for configuration specific to that type of authentication. So each provider should design the configuration model needed to configure the provider and add it to the API below.
 
 Following is the API to be used to save the provider specific configuration to the DB:
-/v1-auth/config
-{
- "type":"config",
- "provider":"<name of the config enclosed(githubconfig/shibbolethconfig)>",
- "enabled":false,
- "accessMode":"unrestricted",
- "allowedIdentities":[],
- "githubconfig": {}
- "shibbolethconfig": {}
-}
+
+    /v1-auth/config
+    {
+     "type":"config",
+     "provider":"<name of the config enclosed(githubconfig/shibbolethconfig)>",
+     "enabled":false,
+     "accessMode":"unrestricted",
+     "allowedIdentities":[],
+     "githubconfig": {}
+     "shibbolethconfig": {}
+    }
 
 Checkout the https://github.com/rancher/rancher-auth-service/tree/master/model package for examples of existing configs.
 
