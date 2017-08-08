@@ -24,6 +24,7 @@ These are the APIs rancher calls for authentication and user/org/team lookup aga
 
 * Authenticate (clientId, clientSecret): 
 HTTP POST to [Github Server Hostname + "/login/oauth/access_token"]
+The accessToken received should be used in the "Authorization" header for subsequent API calls.
 
 * Get User by name:
 HTTP GET to [Github API endpoint + "/users/<user_name>"]
